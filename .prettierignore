@@ -1,0 +1,11 @@
+.next
+out
+build
+next-env.d.ts
+package-lock.json
+pnpm-lock.yaml
+pnpm-workspace.yaml
+src/generated
+convex/_generated
+*.md
+.qa
